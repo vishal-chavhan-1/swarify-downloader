@@ -1,0 +1,11 @@
+# Run with:  docker compose up --build
+# Then open: http://localhost:5000
+services:
+  swarify:
+    build: .
+    ports:
+      - "5000:5000"
+    env_file:
+      - .env          # your Spotify keys (see .env.example)
+    volumes:
+      - ./downloads:/app/downloads   # MP3s land in ./downloads on your computer

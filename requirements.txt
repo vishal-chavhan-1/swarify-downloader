@@ -1,0 +1,7 @@
+# Everything Swarify needs. That's it - 6 small packages.
+flask>=3.0          # the web page (--web mode)
+spotipy>=2.24       # reads track lists from Spotify
+yt-dlp>=2024.8      # finds + downloads the audio from YouTube
+python-dotenv>=1.0  # reads your Spotify keys from .env
+mutagen>=1.47       # puts cover art inside the MP3
+waitress>=3.0       # serves the web page properly when deployed

@@ -1,0 +1,12 @@
+# One-click deploy on Render: New -> Blueprint -> pick this repo.
+services:
+  - type: web
+    name: swarify-downloader
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: SPOTIPY_CLIENT_ID
+        sync: false   # Render will ask you to paste it during setup
+      - key: SPOTIPY_CLIENT_SECRET
+        sync: false

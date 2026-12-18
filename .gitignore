@@ -1,0 +1,11 @@
+.env
+.spotify-cache
+venv/
+__pycache__/
+*.pyc
+downloads/
+*.mp3
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
